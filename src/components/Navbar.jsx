@@ -9,7 +9,7 @@ const Navbar = () => {
   const activeStyle =
     "text-[#D39B2F] after:w-full after:bg-[#D39B2F]";
   return (
-   <div className='h-[210px] w-full bg-[#002E5B] flex justify-around gap-30 items-center' >
+   <div className='h-[210px] w-full bg-[#012549] flex justify-around gap-30 items-center' >
       <img src="https://themrl.com/wp-content/uploads/2019/09/png-MRL-Logo.png" width={"100px"} alt="" />
       <ul className='text-white flex gap-8 text-[19px]'>
         <li>
