@@ -9,7 +9,7 @@ const Navbar = () => {
   const activeStyle =
     "text-[#D39B2F] after:w-full after:bg-[#D39B2F]";
   return (
-   <div className='h-[200px] w-full bg-[#002E5B] flex justify-around gap-30 items-center' >
+   <div className='h-[210px] w-full bg-[#002E5B] flex justify-around gap-30 items-center' >
       <img src="https://themrl.com/wp-content/uploads/2019/09/png-MRL-Logo.png" width={"100px"} alt="" />
       <ul className='text-white flex gap-8 text-[19px]'>
         <li>
@@ -30,7 +30,7 @@ const Navbar = () => {
               `${linkClasses} ${isActive ? activeStyle : ""}`
             }
           >
-            Blog
+            Blogs
             <span className="absolute left-0 -bottom-1 h-[2px] w-0 bg-[#D39B2F] transition-all duration-300 ease-in-out group-hover:w-full"></span>
           </NavLink>
         </li>

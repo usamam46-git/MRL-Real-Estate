@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import { motion } from "framer-motion";
 
 const PageNotFound = () => {
@@ -37,12 +37,12 @@ const PageNotFound = () => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 1, duration: 0.6 }}
       >
-        <Link
+        <NavLink
           to="/"
-          className="mt-8 inline-block bg-white text-[#030147] font-semibold px-6 py-3 rounded-xl shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
+          className="mt-8 inline-block relative z-50 bg-white text-[#030147] font-semibold px-6 py-3 rounded-xl shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
         >
           Go Back Home
-        </Link>
+        </NavLink>
       </motion.div>
 
       <motion.div

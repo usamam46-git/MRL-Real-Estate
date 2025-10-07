@@ -7,15 +7,17 @@ import PageNotFound from '../pages/PageNotFound'
 import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 
 const Routes = () => {
-  const router = createBrowserRouter([
-        {path: "/", element: <Home />},
-        {path: "/blog", element: <Blog />},
-        {path: "/blog/:id", element: <BlogDetail />},
-        {path: "/contact-us", element: <Contactus />},
-        {path: "*", element: <PageNotFound />},
-    ])
-    return (
-        <RouterProvider router={router}/>
-    )
-}
-export default Routes
+  const router = createBrowserRouter(
+    [
+      { path: "/", element: <Home /> },
+      { path: "/blog", element: <Blog /> },
+      { path: "/blog/:id", element: <BlogDetail /> },
+      { path: "/contact-us", element: <Contactus /> },
+      { path: "*", element: <PageNotFound /> },
+    ],
+  );
+
+  return <RouterProvider router={router} />;
+};
+
+export default Routes;
