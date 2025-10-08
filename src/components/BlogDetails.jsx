@@ -22,7 +22,7 @@ const BlogDetails = () => {
         {blog.details}
       </p>
 
-      <Link to="/blogs">
+      <Link to="/blog">
         <button className="mt-10 bg-black text-white px-6 py-2 rounded-md hover:bg-[#030147] transition-all duration-300">
           Back to Blogs
         </button>

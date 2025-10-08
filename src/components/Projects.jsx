@@ -10,7 +10,7 @@ const Projects = () => {
         {projectsData.map((project) => (
           <div
             key={project.id}
-            className="group relative bg-white rounded-2xl overflow-hidden shadow-[0_4px_15px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_25px_rgba(0,0,0,0.1)] transition-all duration-500 ease-out transform hover:-translate-y-2"
+            className="group relative bg-white rounded-xl overflow-hidden shadow-[0_4px_15px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_25px_rgba(0,0,0,0.1)] transition-all duration-500 ease-out transform hover:-translate-y-2"
           >
             <div className="overflow-hidden">
               <img
