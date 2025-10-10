@@ -3,7 +3,7 @@ import Navbar from '../components/Navbar'
 import ContactUs from '../components/ContactUs'
 import Footer from '../components/Footer'
 
-const Contactus = () => {
+const Contact = () => {
   return (
     <div>
       <Navbar />
@@ -13,4 +13,4 @@ const Contactus = () => {
   )
 }
 
-export default Contactus
+export default Contact
