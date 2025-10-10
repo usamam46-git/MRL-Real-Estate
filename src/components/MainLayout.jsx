@@ -6,7 +6,6 @@ const MainLayout = () => {
   return (
     <>
       <ScrollRestoration />
-      {/* You can also include Navbar/Footer here if you want */}
       <Outlet />
     </>
   );

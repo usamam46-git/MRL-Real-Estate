@@ -11,7 +11,7 @@ const Routes = () => {
   const router = createBrowserRouter([
     {
       path: "/",
-      element: <MainLayout />, // ✅ layout wraps all pages
+      element: <MainLayout />,
       children: [
         { path: "/", element: <Home /> },
         { path: "/blog", element: <Blog /> },
